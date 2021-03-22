@@ -1,7 +1,7 @@
 Mapa de Memória 
 
 * 0h0000-0000 - 0h00FF-0000 -> 16MB - Memória Ram principal
-* 0h0100-0000 - 0h0100-0010 -> Registrador do [gerenciador de acesso a memória](DataBusControlRegister], os bytes não usados ficam como reservados
+* 0h0100-0000 - 0h0100-0010 -> Registrador do [gerenciador de acesso a memória](DataBusControlRegister), os bytes não usados ficam como reservados
 * -> Grupo de UARTS
 * -> Grupo de saída de Videos
 * -> Grupo de LCDs
