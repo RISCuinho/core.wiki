@@ -1,0 +1,13 @@
+Mapa de Memória 
+
+0h0000-0000 - 0h00FF-0000 -> 16MB - Memória Ram principal
+0h0100-0000 - 0h0100-0010 -> Registrador do gerenciador de acesso a memória, os bytes não usados ficam como reservados
+-> Grupo de UARTS
+-> Grupo de saída de Videos
+-> Grupo de LCDs
+-> Chaves liga desliga (disponível no DE0-Nano)
+-> Chaves push-botton (disponível no DE0-Nano)
+-> Sensores de nível (disponível no DE0-Nano)
+0hFFFF-F001 - 0hFFFF-F001-> Teclado 16 teclas simples (apenas no DE0-Nano e no HUB75) veja detalhes em [Teclado Simples 16 Teclas](TecladoSimples16Teclas)
+-> Outros Sensores
+-> Memória Rom para gravação
