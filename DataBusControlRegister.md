@@ -12,7 +12,7 @@ Como tal registrado ainda está sendo especificado ele pode vir a sofrer altera�
 00|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
      |               |   |   |   +-- Address-misaligned exception
      |               +---+---+---+-- Tamanho da última leitura  (000 -> Byte, 001 -> Half, 010 -> Word)  [veja abaixo para detalhes](1)
-     +------------------------------ Out Rage ram range memory exception
+     +------------------------------ Not Used Address Exception ([see this issue](https://github.com/DuinOS/riscuinho/issues/11#issuecomment-805183368))
 01|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
 02|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
 03|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
