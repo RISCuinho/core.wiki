@@ -1,6 +1,7 @@
 Assinatura das Instruções para identificação da Extensão usada e do tipo.
 
-|_.  Padrão   |_. Extensão |_. Descrição ||
+|_.  Padrão   |_. Extensão |_. Descrição |
+|_.|
 |>.                         xxxxxxxxxxxxxx-aa | 16 bits | "a" tem que ser diferente de 2'b11 para serem instruções de 16bits (RVC) |
 |>.         xxxxxxxxxxxxxxxxxxxxxxxxx-xxbbb11 | 32 bits |os 2 primeiros bits iguais a "1" e os 3 bits seguintes ("b") diferente de 1, são as instruções das extensões RV32I, RV32E, RV32M... |
 |>. ...xxxx xxxxxxxxxxxxxxxx xxxxxxxxxx011111 | 48 bits |os 5 primeiros bits iguais a "1", e o sexto bit igual a  "0". |
