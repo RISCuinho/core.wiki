@@ -1,0 +1,1 @@
+Participe nas Lives: [https://twitch.tv/CarlosDelfino_BR](https://twitch.tv/CarlosDelfino_BR) e [https://twitch.tv/ArduinoMinas](https://twitch.tv/ArduinoMinas)
