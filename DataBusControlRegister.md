@@ -10,9 +10,10 @@ Como tal registrado ainda está sendo especificado ele pode vir a sofrer altera�
 0h0100-0000 - 0h0100-0003
 32 BITS (UMA WORD)
 00|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
-     |               |   |   |   +-- Address-misaligned exception
-     |               +---+---+---+-- Tamanho da última leitura  (000 -> Byte, 001 -> Half, 010 -> Word)  veja abaixo para detalhes em (1)
-     +------------------------------ Not Used Address Exception, veja detalhes em (2)
+     |           |   |   |   |   +--- DBC is bussy 
+     |           |   |   |   +------- Address-misaligned exception
+     |           +---+---+----------- Tamanho da última leitura  (000 -> Byte, 001 -> Half, 010 -> Word)  veja abaixo para detalhes em (1)
+     +------------------------------- Not Used Address Exception, veja detalhes em (2)
 01|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
 02|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
 03|| 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  RESERVADO
