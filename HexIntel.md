@@ -1,0 +1,32 @@
+O arquivo HEX Intel é um arquivo no formato ASCII com linhas de texto que obedece o formato Intel de arquivos HEX. Cada linha é um em arquivo Intel HEX contem um registro HEX. Estes registros são feitos de números hexadecimais que representam código de linguagem de máquina e/ou dados. arquivos Intel Hex são normalmente para transferir programas e dados que devem ser gravados em ROM ou EPROM. Muitos programadores EPROM ou emuladores podem usar este formato de arquivo.
+
+# O formato
+
+Um arquivo Hex Intel é composto de um certo número de registro HEX. Cada registro é feito de 5 campos exatos que são arranjados na seguinte forma:
+
+```
+:llaaaatt[dd...]cc
+```
+
+Cada grupo de letras corresponde a um campo diferente, e cada letra representa um digital hexadecimal simples. Cada campo é composto de pelo menos dois digitos hexadecimais de comprimento construindo assim um byte como descrito abaixo:
+
+| Campo | Descrição |
+| ----- | --------- |
+|   :   | são os "dois pontos" que iniciam cada registro HEX Intel. |
+|  ll   | é o comprimento do registro em bytes do campo `dd`. |
+| aaaa  | é o endereço que representa o inicio do dado subsequênte no campo. |
+|  tt   | é o campo que representa o típo de registro HEX, que pode ser um dos seguintes: |
+|       | 00 - data record |
+|       | 01 - end-of-file record |
+|       | 02 - extended segment address record |
+|       | 04 - extended linear address record |
+|       | 05 - start linear address record (MDK-ARM only) |
+|  dd   | é o campo de dados propriamente que presenta  um byte dado. um registro pode ter multíplos bytes. O número de bytes de dados na ordem de registo devem bater com o número especificado no campo `ll` |
+
+
+*** CONTINUA **** 
+
+## Fontes:
+
+* https://www.keil.com/support/docs/1584/
+* https://en.wikipedia.org/wiki/Intel_HEX
