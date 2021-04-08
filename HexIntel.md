@@ -55,8 +55,8 @@ Onde:
 * 10 é o número de bytes de dados no registro.
 * 2462 é o endereõ onde o dado está alocado na memória.
 * 00 é o tipo de registro do tipo 00(um registro do tipo dado).
-464C...464C é o dado própriamente.
-33 é o par de digito verificador.
+* 464C...464C é o dado própriamente.
+* 33 é o par de digito verificador.
 
 ## Fontes:
 
