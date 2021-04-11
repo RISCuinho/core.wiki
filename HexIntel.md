@@ -53,10 +53,28 @@ Este registro é decodificado da seguinte forma:
 Onde:
 
 * 10 é o número de bytes de dados no registro.
-* 2462 é o endereõ onde o dado está alocado na memória.
+* 2462 é o endereço onde o dado está alocado na memória.
 * 00 é o tipo de registro do tipo 00(um registro do tipo dado).
-* 464C...464C é o dado própriamente.
+* 464C...464C é o dado propriamente.
 * 33 é o par de digito verificador.
+
+## Registros de Endereçamento Estendido Linear (HEX386)
+
+Registros de endereçamento linear estendido (Extended linear address records) são também conhecidos como registros de endereços de 32-bits e registros HEX386. Estes registros contém os 16bits superiores (bits 16-31) do endereço de dado. O registro de endereço linear extendido sempre tem dois bytes de dados aparenta como a seguir:
+
+```
+:02000004FFFFFC
+```
+
+onde:
+
+* 02 -> é o número de byte de dados no registro.
+* 0000 -> é o campo de endereço. Para o registro de endereço linear extendido, este campo é sempre 0000.
+* 04 -> é o registro do tipo 04 (um registro de endereço linear extendido).
+* FFFF -> são os 16 bits superiores do endereço.
+* FC -> são o digito verificador do registro e é calculado como "01h + NOT(02h + 00h + 00h + 04h + FFh + FFh)".
+
+Quando um registro de endereço linear estendido é lido, o endereço linear estendido gravado no campo de dados é gravado e então aplicado no registro lido subsequente do arquivo HEX Intel. O Endereço linear se mantem efetivo até ser alterado por outro registro de endereço estentido.
 
 ## Fontes:
 
