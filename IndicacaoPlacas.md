@@ -1,0 +1,4 @@
+| Item | Descrição | Preço |
+| --- |--- | ---|
+| [Icebreaker 1.0e fpga Latice](https://s.click.aliexpress.com/e/_Aqo9LJ) | Icebreaker 1.0e fpga Latice ice40up5k RISC-V placa open source suporta nextnr yosys <a href="https://s.click.aliexpress.com/e/_AFPQ2Z" target="_blank"><img src="https://ae01.alicdn.com/kf/Hbf2a95f3853b4f4cbf9bce99f8aa9da4l.jpg_350x350.jpg" /></a> | R$ 280,39 |
+
