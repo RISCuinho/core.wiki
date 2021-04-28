@@ -12,7 +12,7 @@ Mapa de Memória
 * -> Chaves push-botton (disponível no DE0-Nano)
 * -> Sensores de nível (disponível no DE0-Nano)
 
-* 0h0500-0001 - 0h0500-0001 -> Registrador de controle do [GPIO RGB e Chaves da TangNano](GPIOTangNano); 
+* 0h0500-0000 - 0h0500-0003 -> Registrador de controle do [GPIO RGB e Chaves da TangNano](GPIOTangNano); 
 * 0H7ffff000 - 0H7ffff000 -> Espelha a memoria RAM, recurso para testes de endereçamento mais altos. (Ver detalhes no issue #23)
 * 0hFFFF-F001 - 0hFFFF-F001-> Teclado 16 teclas simples (apenas no DE0-Nano e no HUB75) veja detalhes em [Teclado Simples 16 Teclas](TecladoSimples16Teclas)
 * -> Outros Sensores
