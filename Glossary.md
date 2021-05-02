@@ -24,6 +24,7 @@
 | IOB | Input/Output Block |
 | SSRAM | Shadow Static Random Access Memory |
 | BSRAM | Block Static Random Access Memory |
+| SIP | System in Package |
 | SP | Single Port 16K BSRAM |
 | SDP | Semi Dual Port 16K BSRAM |
 | DP | True Dual Port 16K BSRAM |
