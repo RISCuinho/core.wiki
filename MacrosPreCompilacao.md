@@ -27,5 +27,7 @@ Abaixo listo as macros que estou encontrando nos meus estudos:
 `ifdef Veritak
       $display("Veritak <http://www.sugawara-systems.com>");
 `endif
-
+`ifdef ALTERA_RESERVED_QIS
+      $display("Quatus");
+`endif
 ```
